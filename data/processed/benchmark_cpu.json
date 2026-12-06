@@ -1,0 +1,22 @@
+{
+  "imgsz": 640,
+  "onnx_path": "models\\yolov8n.onnx",
+  "results": {
+    "pytorch_cpu": {
+      "runtime": "pytorch_cpu",
+      "num_frames": 150,
+      "mean_ms": 47.05,
+      "p50_ms": 46.32,
+      "p95_ms": 52.4,
+      "fps": 21.25
+    },
+    "onnxruntime_cpu": {
+      "runtime": "onnxruntime_cpu",
+      "num_frames": 150,
+      "mean_ms": 30.09,
+      "p50_ms": 29.68,
+      "p95_ms": 32.55,
+      "fps": 33.23
+    }
+  }
+}

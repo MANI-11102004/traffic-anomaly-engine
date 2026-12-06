@@ -1,0 +1,1202 @@
+[
+  {
+    "frame_id": 0,
+    "source_frame_idx": 0,
+    "timestamp_sec": 0.0,
+    "image_path": "data\\processed\\frames\\frame_000000.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 1,
+    "source_frame_idx": 2,
+    "timestamp_sec": 0.08,
+    "image_path": "data\\processed\\frames\\frame_000001.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 2,
+    "source_frame_idx": 4,
+    "timestamp_sec": 0.16,
+    "image_path": "data\\processed\\frames\\frame_000002.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 3,
+    "source_frame_idx": 6,
+    "timestamp_sec": 0.24,
+    "image_path": "data\\processed\\frames\\frame_000003.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 4,
+    "source_frame_idx": 8,
+    "timestamp_sec": 0.32,
+    "image_path": "data\\processed\\frames\\frame_000004.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 5,
+    "source_frame_idx": 10,
+    "timestamp_sec": 0.4,
+    "image_path": "data\\processed\\frames\\frame_000005.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 6,
+    "source_frame_idx": 12,
+    "timestamp_sec": 0.48,
+    "image_path": "data\\processed\\frames\\frame_000006.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 7,
+    "source_frame_idx": 14,
+    "timestamp_sec": 0.56,
+    "image_path": "data\\processed\\frames\\frame_000007.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 8,
+    "source_frame_idx": 16,
+    "timestamp_sec": 0.64,
+    "image_path": "data\\processed\\frames\\frame_000008.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 9,
+    "source_frame_idx": 18,
+    "timestamp_sec": 0.72,
+    "image_path": "data\\processed\\frames\\frame_000009.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 10,
+    "source_frame_idx": 20,
+    "timestamp_sec": 0.8,
+    "image_path": "data\\processed\\frames\\frame_000010.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 11,
+    "source_frame_idx": 22,
+    "timestamp_sec": 0.88,
+    "image_path": "data\\processed\\frames\\frame_000011.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 12,
+    "source_frame_idx": 24,
+    "timestamp_sec": 0.96,
+    "image_path": "data\\processed\\frames\\frame_000012.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 13,
+    "source_frame_idx": 26,
+    "timestamp_sec": 1.04,
+    "image_path": "data\\processed\\frames\\frame_000013.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 14,
+    "source_frame_idx": 28,
+    "timestamp_sec": 1.12,
+    "image_path": "data\\processed\\frames\\frame_000014.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 15,
+    "source_frame_idx": 30,
+    "timestamp_sec": 1.2,
+    "image_path": "data\\processed\\frames\\frame_000015.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 16,
+    "source_frame_idx": 32,
+    "timestamp_sec": 1.28,
+    "image_path": "data\\processed\\frames\\frame_000016.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 17,
+    "source_frame_idx": 34,
+    "timestamp_sec": 1.36,
+    "image_path": "data\\processed\\frames\\frame_000017.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 18,
+    "source_frame_idx": 36,
+    "timestamp_sec": 1.44,
+    "image_path": "data\\processed\\frames\\frame_000018.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 19,
+    "source_frame_idx": 38,
+    "timestamp_sec": 1.52,
+    "image_path": "data\\processed\\frames\\frame_000019.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 20,
+    "source_frame_idx": 40,
+    "timestamp_sec": 1.6,
+    "image_path": "data\\processed\\frames\\frame_000020.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 21,
+    "source_frame_idx": 42,
+    "timestamp_sec": 1.68,
+    "image_path": "data\\processed\\frames\\frame_000021.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 22,
+    "source_frame_idx": 44,
+    "timestamp_sec": 1.76,
+    "image_path": "data\\processed\\frames\\frame_000022.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 23,
+    "source_frame_idx": 46,
+    "timestamp_sec": 1.84,
+    "image_path": "data\\processed\\frames\\frame_000023.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 24,
+    "source_frame_idx": 48,
+    "timestamp_sec": 1.92,
+    "image_path": "data\\processed\\frames\\frame_000024.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 25,
+    "source_frame_idx": 50,
+    "timestamp_sec": 2.0,
+    "image_path": "data\\processed\\frames\\frame_000025.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 26,
+    "source_frame_idx": 52,
+    "timestamp_sec": 2.08,
+    "image_path": "data\\processed\\frames\\frame_000026.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 27,
+    "source_frame_idx": 54,
+    "timestamp_sec": 2.16,
+    "image_path": "data\\processed\\frames\\frame_000027.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 28,
+    "source_frame_idx": 56,
+    "timestamp_sec": 2.24,
+    "image_path": "data\\processed\\frames\\frame_000028.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 29,
+    "source_frame_idx": 58,
+    "timestamp_sec": 2.32,
+    "image_path": "data\\processed\\frames\\frame_000029.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 30,
+    "source_frame_idx": 60,
+    "timestamp_sec": 2.4,
+    "image_path": "data\\processed\\frames\\frame_000030.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 31,
+    "source_frame_idx": 62,
+    "timestamp_sec": 2.48,
+    "image_path": "data\\processed\\frames\\frame_000031.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 32,
+    "source_frame_idx": 64,
+    "timestamp_sec": 2.56,
+    "image_path": "data\\processed\\frames\\frame_000032.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 33,
+    "source_frame_idx": 66,
+    "timestamp_sec": 2.64,
+    "image_path": "data\\processed\\frames\\frame_000033.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 34,
+    "source_frame_idx": 68,
+    "timestamp_sec": 2.72,
+    "image_path": "data\\processed\\frames\\frame_000034.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 35,
+    "source_frame_idx": 70,
+    "timestamp_sec": 2.8,
+    "image_path": "data\\processed\\frames\\frame_000035.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 36,
+    "source_frame_idx": 72,
+    "timestamp_sec": 2.88,
+    "image_path": "data\\processed\\frames\\frame_000036.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 37,
+    "source_frame_idx": 74,
+    "timestamp_sec": 2.96,
+    "image_path": "data\\processed\\frames\\frame_000037.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 38,
+    "source_frame_idx": 76,
+    "timestamp_sec": 3.04,
+    "image_path": "data\\processed\\frames\\frame_000038.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 39,
+    "source_frame_idx": 78,
+    "timestamp_sec": 3.12,
+    "image_path": "data\\processed\\frames\\frame_000039.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 40,
+    "source_frame_idx": 80,
+    "timestamp_sec": 3.2,
+    "image_path": "data\\processed\\frames\\frame_000040.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 41,
+    "source_frame_idx": 82,
+    "timestamp_sec": 3.28,
+    "image_path": "data\\processed\\frames\\frame_000041.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 42,
+    "source_frame_idx": 84,
+    "timestamp_sec": 3.36,
+    "image_path": "data\\processed\\frames\\frame_000042.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 43,
+    "source_frame_idx": 86,
+    "timestamp_sec": 3.44,
+    "image_path": "data\\processed\\frames\\frame_000043.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 44,
+    "source_frame_idx": 88,
+    "timestamp_sec": 3.52,
+    "image_path": "data\\processed\\frames\\frame_000044.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 45,
+    "source_frame_idx": 90,
+    "timestamp_sec": 3.6,
+    "image_path": "data\\processed\\frames\\frame_000045.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 46,
+    "source_frame_idx": 92,
+    "timestamp_sec": 3.68,
+    "image_path": "data\\processed\\frames\\frame_000046.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 47,
+    "source_frame_idx": 94,
+    "timestamp_sec": 3.76,
+    "image_path": "data\\processed\\frames\\frame_000047.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 48,
+    "source_frame_idx": 96,
+    "timestamp_sec": 3.84,
+    "image_path": "data\\processed\\frames\\frame_000048.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 49,
+    "source_frame_idx": 98,
+    "timestamp_sec": 3.92,
+    "image_path": "data\\processed\\frames\\frame_000049.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 50,
+    "source_frame_idx": 100,
+    "timestamp_sec": 4.0,
+    "image_path": "data\\processed\\frames\\frame_000050.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 51,
+    "source_frame_idx": 102,
+    "timestamp_sec": 4.08,
+    "image_path": "data\\processed\\frames\\frame_000051.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 52,
+    "source_frame_idx": 104,
+    "timestamp_sec": 4.16,
+    "image_path": "data\\processed\\frames\\frame_000052.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 53,
+    "source_frame_idx": 106,
+    "timestamp_sec": 4.24,
+    "image_path": "data\\processed\\frames\\frame_000053.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 54,
+    "source_frame_idx": 108,
+    "timestamp_sec": 4.32,
+    "image_path": "data\\processed\\frames\\frame_000054.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 55,
+    "source_frame_idx": 110,
+    "timestamp_sec": 4.4,
+    "image_path": "data\\processed\\frames\\frame_000055.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 56,
+    "source_frame_idx": 112,
+    "timestamp_sec": 4.48,
+    "image_path": "data\\processed\\frames\\frame_000056.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 57,
+    "source_frame_idx": 114,
+    "timestamp_sec": 4.56,
+    "image_path": "data\\processed\\frames\\frame_000057.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 58,
+    "source_frame_idx": 116,
+    "timestamp_sec": 4.64,
+    "image_path": "data\\processed\\frames\\frame_000058.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 59,
+    "source_frame_idx": 118,
+    "timestamp_sec": 4.72,
+    "image_path": "data\\processed\\frames\\frame_000059.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 60,
+    "source_frame_idx": 120,
+    "timestamp_sec": 4.8,
+    "image_path": "data\\processed\\frames\\frame_000060.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 61,
+    "source_frame_idx": 122,
+    "timestamp_sec": 4.88,
+    "image_path": "data\\processed\\frames\\frame_000061.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 62,
+    "source_frame_idx": 124,
+    "timestamp_sec": 4.96,
+    "image_path": "data\\processed\\frames\\frame_000062.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 63,
+    "source_frame_idx": 126,
+    "timestamp_sec": 5.04,
+    "image_path": "data\\processed\\frames\\frame_000063.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 64,
+    "source_frame_idx": 128,
+    "timestamp_sec": 5.12,
+    "image_path": "data\\processed\\frames\\frame_000064.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 65,
+    "source_frame_idx": 130,
+    "timestamp_sec": 5.2,
+    "image_path": "data\\processed\\frames\\frame_000065.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 66,
+    "source_frame_idx": 132,
+    "timestamp_sec": 5.28,
+    "image_path": "data\\processed\\frames\\frame_000066.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 67,
+    "source_frame_idx": 134,
+    "timestamp_sec": 5.36,
+    "image_path": "data\\processed\\frames\\frame_000067.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 68,
+    "source_frame_idx": 136,
+    "timestamp_sec": 5.44,
+    "image_path": "data\\processed\\frames\\frame_000068.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 69,
+    "source_frame_idx": 138,
+    "timestamp_sec": 5.52,
+    "image_path": "data\\processed\\frames\\frame_000069.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 70,
+    "source_frame_idx": 140,
+    "timestamp_sec": 5.6,
+    "image_path": "data\\processed\\frames\\frame_000070.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 71,
+    "source_frame_idx": 142,
+    "timestamp_sec": 5.68,
+    "image_path": "data\\processed\\frames\\frame_000071.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 72,
+    "source_frame_idx": 144,
+    "timestamp_sec": 5.76,
+    "image_path": "data\\processed\\frames\\frame_000072.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 73,
+    "source_frame_idx": 146,
+    "timestamp_sec": 5.84,
+    "image_path": "data\\processed\\frames\\frame_000073.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 74,
+    "source_frame_idx": 148,
+    "timestamp_sec": 5.92,
+    "image_path": "data\\processed\\frames\\frame_000074.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 75,
+    "source_frame_idx": 150,
+    "timestamp_sec": 6.0,
+    "image_path": "data\\processed\\frames\\frame_000075.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 76,
+    "source_frame_idx": 152,
+    "timestamp_sec": 6.08,
+    "image_path": "data\\processed\\frames\\frame_000076.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 77,
+    "source_frame_idx": 154,
+    "timestamp_sec": 6.16,
+    "image_path": "data\\processed\\frames\\frame_000077.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 78,
+    "source_frame_idx": 156,
+    "timestamp_sec": 6.24,
+    "image_path": "data\\processed\\frames\\frame_000078.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 79,
+    "source_frame_idx": 158,
+    "timestamp_sec": 6.32,
+    "image_path": "data\\processed\\frames\\frame_000079.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 80,
+    "source_frame_idx": 160,
+    "timestamp_sec": 6.4,
+    "image_path": "data\\processed\\frames\\frame_000080.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 81,
+    "source_frame_idx": 162,
+    "timestamp_sec": 6.48,
+    "image_path": "data\\processed\\frames\\frame_000081.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 82,
+    "source_frame_idx": 164,
+    "timestamp_sec": 6.56,
+    "image_path": "data\\processed\\frames\\frame_000082.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 83,
+    "source_frame_idx": 166,
+    "timestamp_sec": 6.64,
+    "image_path": "data\\processed\\frames\\frame_000083.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 84,
+    "source_frame_idx": 168,
+    "timestamp_sec": 6.72,
+    "image_path": "data\\processed\\frames\\frame_000084.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 85,
+    "source_frame_idx": 170,
+    "timestamp_sec": 6.8,
+    "image_path": "data\\processed\\frames\\frame_000085.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 86,
+    "source_frame_idx": 172,
+    "timestamp_sec": 6.88,
+    "image_path": "data\\processed\\frames\\frame_000086.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 87,
+    "source_frame_idx": 174,
+    "timestamp_sec": 6.96,
+    "image_path": "data\\processed\\frames\\frame_000087.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 88,
+    "source_frame_idx": 176,
+    "timestamp_sec": 7.04,
+    "image_path": "data\\processed\\frames\\frame_000088.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 89,
+    "source_frame_idx": 178,
+    "timestamp_sec": 7.12,
+    "image_path": "data\\processed\\frames\\frame_000089.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 90,
+    "source_frame_idx": 180,
+    "timestamp_sec": 7.2,
+    "image_path": "data\\processed\\frames\\frame_000090.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 91,
+    "source_frame_idx": 182,
+    "timestamp_sec": 7.28,
+    "image_path": "data\\processed\\frames\\frame_000091.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 92,
+    "source_frame_idx": 184,
+    "timestamp_sec": 7.36,
+    "image_path": "data\\processed\\frames\\frame_000092.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 93,
+    "source_frame_idx": 186,
+    "timestamp_sec": 7.44,
+    "image_path": "data\\processed\\frames\\frame_000093.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 94,
+    "source_frame_idx": 188,
+    "timestamp_sec": 7.52,
+    "image_path": "data\\processed\\frames\\frame_000094.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 95,
+    "source_frame_idx": 190,
+    "timestamp_sec": 7.6,
+    "image_path": "data\\processed\\frames\\frame_000095.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 96,
+    "source_frame_idx": 192,
+    "timestamp_sec": 7.68,
+    "image_path": "data\\processed\\frames\\frame_000096.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 97,
+    "source_frame_idx": 194,
+    "timestamp_sec": 7.76,
+    "image_path": "data\\processed\\frames\\frame_000097.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 98,
+    "source_frame_idx": 196,
+    "timestamp_sec": 7.84,
+    "image_path": "data\\processed\\frames\\frame_000098.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 99,
+    "source_frame_idx": 198,
+    "timestamp_sec": 7.92,
+    "image_path": "data\\processed\\frames\\frame_000099.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 100,
+    "source_frame_idx": 200,
+    "timestamp_sec": 8.0,
+    "image_path": "data\\processed\\frames\\frame_000100.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 101,
+    "source_frame_idx": 202,
+    "timestamp_sec": 8.08,
+    "image_path": "data\\processed\\frames\\frame_000101.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 102,
+    "source_frame_idx": 204,
+    "timestamp_sec": 8.16,
+    "image_path": "data\\processed\\frames\\frame_000102.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 103,
+    "source_frame_idx": 206,
+    "timestamp_sec": 8.24,
+    "image_path": "data\\processed\\frames\\frame_000103.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 104,
+    "source_frame_idx": 208,
+    "timestamp_sec": 8.32,
+    "image_path": "data\\processed\\frames\\frame_000104.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 105,
+    "source_frame_idx": 210,
+    "timestamp_sec": 8.4,
+    "image_path": "data\\processed\\frames\\frame_000105.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 106,
+    "source_frame_idx": 212,
+    "timestamp_sec": 8.48,
+    "image_path": "data\\processed\\frames\\frame_000106.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 107,
+    "source_frame_idx": 214,
+    "timestamp_sec": 8.56,
+    "image_path": "data\\processed\\frames\\frame_000107.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 108,
+    "source_frame_idx": 216,
+    "timestamp_sec": 8.64,
+    "image_path": "data\\processed\\frames\\frame_000108.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 109,
+    "source_frame_idx": 218,
+    "timestamp_sec": 8.72,
+    "image_path": "data\\processed\\frames\\frame_000109.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 110,
+    "source_frame_idx": 220,
+    "timestamp_sec": 8.8,
+    "image_path": "data\\processed\\frames\\frame_000110.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 111,
+    "source_frame_idx": 222,
+    "timestamp_sec": 8.88,
+    "image_path": "data\\processed\\frames\\frame_000111.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 112,
+    "source_frame_idx": 224,
+    "timestamp_sec": 8.96,
+    "image_path": "data\\processed\\frames\\frame_000112.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 113,
+    "source_frame_idx": 226,
+    "timestamp_sec": 9.04,
+    "image_path": "data\\processed\\frames\\frame_000113.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 114,
+    "source_frame_idx": 228,
+    "timestamp_sec": 9.12,
+    "image_path": "data\\processed\\frames\\frame_000114.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 115,
+    "source_frame_idx": 230,
+    "timestamp_sec": 9.2,
+    "image_path": "data\\processed\\frames\\frame_000115.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 116,
+    "source_frame_idx": 232,
+    "timestamp_sec": 9.28,
+    "image_path": "data\\processed\\frames\\frame_000116.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 117,
+    "source_frame_idx": 234,
+    "timestamp_sec": 9.36,
+    "image_path": "data\\processed\\frames\\frame_000117.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 118,
+    "source_frame_idx": 236,
+    "timestamp_sec": 9.44,
+    "image_path": "data\\processed\\frames\\frame_000118.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 119,
+    "source_frame_idx": 238,
+    "timestamp_sec": 9.52,
+    "image_path": "data\\processed\\frames\\frame_000119.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 120,
+    "source_frame_idx": 240,
+    "timestamp_sec": 9.6,
+    "image_path": "data\\processed\\frames\\frame_000120.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 121,
+    "source_frame_idx": 242,
+    "timestamp_sec": 9.68,
+    "image_path": "data\\processed\\frames\\frame_000121.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 122,
+    "source_frame_idx": 244,
+    "timestamp_sec": 9.76,
+    "image_path": "data\\processed\\frames\\frame_000122.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 123,
+    "source_frame_idx": 246,
+    "timestamp_sec": 9.84,
+    "image_path": "data\\processed\\frames\\frame_000123.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 124,
+    "source_frame_idx": 248,
+    "timestamp_sec": 9.92,
+    "image_path": "data\\processed\\frames\\frame_000124.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 125,
+    "source_frame_idx": 250,
+    "timestamp_sec": 10.0,
+    "image_path": "data\\processed\\frames\\frame_000125.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 126,
+    "source_frame_idx": 252,
+    "timestamp_sec": 10.08,
+    "image_path": "data\\processed\\frames\\frame_000126.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 127,
+    "source_frame_idx": 254,
+    "timestamp_sec": 10.16,
+    "image_path": "data\\processed\\frames\\frame_000127.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 128,
+    "source_frame_idx": 256,
+    "timestamp_sec": 10.24,
+    "image_path": "data\\processed\\frames\\frame_000128.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 129,
+    "source_frame_idx": 258,
+    "timestamp_sec": 10.32,
+    "image_path": "data\\processed\\frames\\frame_000129.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 130,
+    "source_frame_idx": 260,
+    "timestamp_sec": 10.4,
+    "image_path": "data\\processed\\frames\\frame_000130.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 131,
+    "source_frame_idx": 262,
+    "timestamp_sec": 10.48,
+    "image_path": "data\\processed\\frames\\frame_000131.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 132,
+    "source_frame_idx": 264,
+    "timestamp_sec": 10.56,
+    "image_path": "data\\processed\\frames\\frame_000132.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 133,
+    "source_frame_idx": 266,
+    "timestamp_sec": 10.64,
+    "image_path": "data\\processed\\frames\\frame_000133.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 134,
+    "source_frame_idx": 268,
+    "timestamp_sec": 10.72,
+    "image_path": "data\\processed\\frames\\frame_000134.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 135,
+    "source_frame_idx": 270,
+    "timestamp_sec": 10.8,
+    "image_path": "data\\processed\\frames\\frame_000135.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 136,
+    "source_frame_idx": 272,
+    "timestamp_sec": 10.88,
+    "image_path": "data\\processed\\frames\\frame_000136.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 137,
+    "source_frame_idx": 274,
+    "timestamp_sec": 10.96,
+    "image_path": "data\\processed\\frames\\frame_000137.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 138,
+    "source_frame_idx": 276,
+    "timestamp_sec": 11.04,
+    "image_path": "data\\processed\\frames\\frame_000138.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 139,
+    "source_frame_idx": 278,
+    "timestamp_sec": 11.12,
+    "image_path": "data\\processed\\frames\\frame_000139.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 140,
+    "source_frame_idx": 280,
+    "timestamp_sec": 11.2,
+    "image_path": "data\\processed\\frames\\frame_000140.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 141,
+    "source_frame_idx": 282,
+    "timestamp_sec": 11.28,
+    "image_path": "data\\processed\\frames\\frame_000141.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 142,
+    "source_frame_idx": 284,
+    "timestamp_sec": 11.36,
+    "image_path": "data\\processed\\frames\\frame_000142.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 143,
+    "source_frame_idx": 286,
+    "timestamp_sec": 11.44,
+    "image_path": "data\\processed\\frames\\frame_000143.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 144,
+    "source_frame_idx": 288,
+    "timestamp_sec": 11.52,
+    "image_path": "data\\processed\\frames\\frame_000144.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 145,
+    "source_frame_idx": 290,
+    "timestamp_sec": 11.6,
+    "image_path": "data\\processed\\frames\\frame_000145.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 146,
+    "source_frame_idx": 292,
+    "timestamp_sec": 11.68,
+    "image_path": "data\\processed\\frames\\frame_000146.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 147,
+    "source_frame_idx": 294,
+    "timestamp_sec": 11.76,
+    "image_path": "data\\processed\\frames\\frame_000147.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 148,
+    "source_frame_idx": 296,
+    "timestamp_sec": 11.84,
+    "image_path": "data\\processed\\frames\\frame_000148.jpg",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "frame_id": 149,
+    "source_frame_idx": 298,
+    "timestamp_sec": 11.92,
+    "image_path": "data\\processed\\frames\\frame_000149.jpg",
+    "width": 640,
+    "height": 640
+  }
+]

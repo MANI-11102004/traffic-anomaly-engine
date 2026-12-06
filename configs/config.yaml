@@ -1,0 +1,30 @@
+project:
+  name: traffic-anomaly-engine
+  seed: 42
+
+video:
+  source_path: data/raw/sample_traffic.mp4
+  target_fps: 10
+  resize_width: 640
+  resize_height: 640
+  min_width: 320
+  min_height: 240
+
+analytics:
+  count_line_y: 360
+  speed_scale_m_per_px: 0.05
+  overspeed_kmh: 80.0
+  min_speed_samples: 3
+  stopped_max_move_px: 12.0
+  stopped_min_seconds: 8.0
+
+model:
+  weights_pt: models/yolov8n.pt
+  onnx_path: models/yolov8n.onnx
+  conf_threshold: 0.35
+  iou_threshold: 0.50
+  vehicle_classes: ["car", "motorcycle", "bus", "truck"]
+
+api:
+  host: 0.0.0.0
+  port: 8000

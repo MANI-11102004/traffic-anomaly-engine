@@ -1,0 +1,48 @@
+{
+  "summary": {
+    "frames_processed": 150,
+    "total_line_crossings": 9,
+    "counts_by_class": {
+      "bus": 9
+    },
+    "unique_tracked_vehicles": 123,
+    "anomaly_count": 2
+  },
+  "anomalies": [
+    {
+      "event_type": "overspeed",
+      "track_id": 338,
+      "vehicle_class": "bus",
+      "timestamp_sec": 4.64,
+      "frame_id": 58,
+      "bbox_xyxy": [
+        407.4,
+        480.8,
+        601.4,
+        633.9
+      ],
+      "details": {
+        "speed_kmh": 103.8,
+        "threshold_kmh": 80.0
+      }
+    },
+    {
+      "event_type": "overspeed",
+      "track_id": 369,
+      "vehicle_class": "bus",
+      "timestamp_sec": 7.2,
+      "frame_id": 90,
+      "bbox_xyxy": [
+        476.8,
+        419.6,
+        594.3,
+        581.1
+      ],
+      "details": {
+        "speed_kmh": 88.3,
+        "threshold_kmh": 80.0
+      }
+    }
+  ],
+  "annotated_video_path": "data\\processed\\annotated_traffic.mp4"
+}
