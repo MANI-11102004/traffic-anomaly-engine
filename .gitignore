@@ -1,0 +1,44 @@
+@'
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Build, packaging, and test caches
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Dataset, uploads, and generated outputs
+data/raw/
+data/uploads/
+data/processed/
+
+# Model weights, ONNX artifacts, and transcoded videos
+models/*.pt
+models/*.onnx
+*.h264.mp4
+
+# Environment variables and local overrides
+.env
+.env.*
+!.env.example
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+'@ | Set-Content -Path .gitignore -Encoding UTF8

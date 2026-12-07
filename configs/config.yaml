@@ -11,16 +11,44 @@ video:
   min_height: 240
 
 analytics:
-  count_line_y: 360
+  # Lowered slightly from 360 to catch vehicles moving along the lower-mid roadway in 640x640 frames
+  count_line_y: 330
   speed_scale_m_per_px: 0.05
-  overspeed_kmh: 80.0
+  overspeed_kmh: 65.0
   min_speed_samples: 3
   stopped_max_move_px: 12.0
-  stopped_min_seconds: 8.0
+  stopped_min_seconds: 5.0
+  homography:
+    enabled: false
+    src_points_px:
+      - [40.0, 270.0]
+      - [360.0, 270.0]
+      - [420.0, 470.0]
+      - [20.0, 470.0]
+    dst_points_m:
+      - [0.0, 0.0]
+      - [14.0, 0.0]
+      - [14.0, 25.0]
+      - [0.0, 25.0]
+  zones:
+    enabled: false
+    # Expected normal movement direction in image pixels: e.g. [1.0, 0.0] (right) or [0.0, 1.0] (down)
+    expected_direction_xy: [1.0, 0.0]
+    wrong_way_min_cosine: -0.5
+    wrong_way_min_move_px: 25.0
+    # Polygon zone around the main vehicle/crosswalk lane in 640x640 coordinates
+    restricted_stop_polygon_px:
+      - [30.0, 280.0]
+      - [380.0, 280.0]
+      - [410.0, 460.0]
+      - [25.0, 460.0]
+    restricted_stop_min_seconds: 3.0
 
 model:
+  backend: "onnx"                  # Options: "pytorch", "onnx", "onnx_int8"
   weights_pt: models/yolov8n.pt
   onnx_path: models/yolov8n.onnx
+  int8_onnx_path: models/yolov8n_int8.onnx
   conf_threshold: 0.35
   iou_threshold: 0.50
   vehicle_classes: ["car", "motorcycle", "bus", "truck"]

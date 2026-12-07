@@ -2,15 +2,18 @@ from __future__ import annotations
 
 import json
 import math
+import subprocess
 from collections import defaultdict
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
 import cv2
-from ultralytics import YOLO
 
 from src.data.ingest import load_config
+from src.models.homography import HomographyCalibrator
+from src.models.loader import resolve_and_load_model
+from src.models.zones import ZoneRuleEvaluator
 
 
 @dataclass
@@ -39,6 +42,53 @@ class TrackState:
     anchor_timestamp: float | None = None
     stopped_emitted: bool = False
     overspeed_emitted: bool = False
+    wrong_way_emitted: bool = False
+
+
+def _open_video_writer(
+    out_path: Path, fps: float, width: int, height: int
+) -> cv2.VideoWriter:
+    for codec in ("mp4v", "avc1", "H264"):
+        fourcc = cv2.VideoWriter_fourcc(*codec)
+        writer = cv2.VideoWriter(str(out_path), fourcc, fps, (width, height))
+        if writer.isOpened():
+            return writer
+    raise RuntimeError(f"Could not initialize VideoWriter for {out_path}")
+
+
+def _transcode_to_h264(mp4_path: Path, fps: float) -> None:
+    if not mp4_path.exists():
+        return
+    try:
+        import imageio_ffmpeg
+
+        ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
+        temp_path = mp4_path.with_suffix(".h264.mp4")
+        cmd = [
+            ffmpeg_exe,
+            "-y",
+            "-i",
+            str(mp4_path),
+            "-r",
+            str(fps),
+            "-c:v",
+            "libx264",
+            "-pix_fmt",
+            "yuv420p",
+            "-movflags",
+            "+faststart",
+            str(temp_path),
+        ]
+        subprocess.run(
+            cmd,
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        if temp_path.exists() and temp_path.stat().st_size > 0:
+            temp_path.replace(mp4_path)
+    except Exception:
+        pass
 
 
 def analyze_frames(
@@ -64,15 +114,17 @@ def analyze_frames(
     if not frames:
         raise ValueError("Manifest contains 0 frames.")
 
-    Path("models").mkdir(parents=True, exist_ok=True)
-    model = YOLO(m_cfg.get("weights_pt", "models/yolov8n.pt"))
+    model, active_backend, active_artifact = resolve_and_load_model(m_cfg)
+    calibrator = HomographyCalibrator.from_analytics_config(a_cfg)
+    zone_eval = ZoneRuleEvaluator.from_analytics_config(a_cfg)
 
-    allowed_classes = set(m_cfg.get("vehicle_classes", ["car", "motorcycle", "bus", "truck"]))
+    allowed_classes = set(
+        m_cfg.get("vehicle_classes", ["car", "motorcycle", "bus", "truck"])
+    )
     conf_thresh = float(m_cfg.get("conf_threshold", 0.35))
     iou_thresh = float(m_cfg.get("iou_threshold", 0.50))
 
     count_line_y = float(a_cfg.get("count_line_y", 360))
-    speed_scale = float(a_cfg.get("speed_scale_m_per_px", 0.05))
     overspeed_kmh = float(a_cfg.get("overspeed_kmh", 80.0))
     min_speed_samples = int(a_cfg.get("min_speed_samples", 3))
     stopped_max_move_px = float(a_cfg.get("stopped_max_move_px", 12.0))
@@ -90,8 +142,7 @@ def analyze_frames(
 
     out_video_file = Path(video_out_path)
     out_video_file.parent.mkdir(parents=True, exist_ok=True)
-    fourcc = cv2.VideoWriter_fourcc(*"mp4v")
-    writer = cv2.VideoWriter(str(out_video_file), fourcc, target_fps, (resize_w, resize_h))
+    writer = _open_video_writer(out_video_file, target_fps, resize_w, resize_h)
 
     try:
         for item in frames:
@@ -123,7 +174,9 @@ def analyze_frames(
                 conf_arr = boxes.conf.cpu().numpy()
                 names = results[0].names
 
-                for box_xyxy, track_id, cls_idx, conf in zip(xyxy_arr, ids_arr, cls_arr, conf_arr):
+                for box_xyxy, track_id, cls_idx, conf in zip(
+                    xyxy_arr, ids_arr, cls_arr, conf_arr
+                ):
                     cls_name = names.get(int(cls_idx), str(cls_idx))
                     if cls_name not in allowed_classes:
                         continue
@@ -138,8 +191,7 @@ def analyze_frames(
                     if prev is not None:
                         prev.sample_count += 1
                         dt = max(1e-3, timestamp_sec - prev.last_timestamp)
-                        dist_px = math.hypot(cx - prev.last_center[0], cy - prev.last_center[1])
-                        dist_m = dist_px * speed_scale
+                        dist_m = calibrator.distance_meters(prev.last_center, (cx, cy))
                         inst_speed_kmh = (dist_m / dt) * 3.6
 
                         if prev.sample_count >= min_speed_samples and inst_speed_kmh <= 200.0:
@@ -155,6 +207,13 @@ def analyze_frames(
                                 total_count += 1
                                 counts_by_class[cls_name] += 1
 
+                        in_restricted = zone_eval.in_restricted_zone((cx, cy))
+                        req_stop_sec = (
+                            zone_eval.restricted_stop_min_seconds
+                            if in_restricted
+                            else stopped_min_seconds
+                        )
+
                         if prev.anchor_center is None or prev.anchor_timestamp is None:
                             prev.anchor_center = (cx, cy)
                             prev.anchor_timestamp = timestamp_sec
@@ -167,17 +226,25 @@ def analyze_frames(
                                 prev.anchor_timestamp = timestamp_sec
                             else:
                                 stopped_duration = timestamp_sec - prev.anchor_timestamp
-                                if stopped_duration >= stopped_min_seconds and not prev.stopped_emitted:
+                                if stopped_duration >= req_stop_sec and not prev.stopped_emitted:
                                     prev.stopped_emitted = True
+                                    event_kind = (
+                                        "restricted_zone_stop"
+                                        if in_restricted
+                                        else "stopped_vehicle"
+                                    )
                                     anomalies.append(
                                         AnomalyEvent(
-                                            event_type="stopped_vehicle",
+                                            event_type=event_kind,
                                             track_id=int(track_id),
                                             vehicle_class=cls_name,
                                             timestamp_sec=round(timestamp_sec, 3),
                                             frame_id=frame_id,
                                             bbox_xyxy=[round(v, 1) for v in [x1, y1, x2, y2]],
-                                            details={"stopped_duration_sec": round(stopped_duration, 2)},
+                                            details={
+                                                "stopped_duration_sec": round(stopped_duration, 2),
+                                                "restricted_zone": in_restricted,
+                                            },
                                         )
                                     )
 
@@ -201,6 +268,27 @@ def analyze_frames(
                                     },
                                 )
                             )
+
+                        if prev.sample_count >= min_speed_samples and not prev.wrong_way_emitted:
+                            wrong_way, cos_sim = zone_eval.is_wrong_way(
+                                prev.last_center, (cx, cy)
+                            )
+                            if wrong_way:
+                                prev.wrong_way_emitted = True
+                                anomalies.append(
+                                    AnomalyEvent(
+                                        event_type="wrong_way",
+                                        track_id=int(track_id),
+                                        vehicle_class=cls_name,
+                                        timestamp_sec=round(timestamp_sec, 3),
+                                        frame_id=frame_id,
+                                        bbox_xyxy=[round(v, 1) for v in [x1, y1, x2, y2]],
+                                        details={
+                                            "direction_cosine": cos_sim,
+                                            "threshold_cosine": zone_eval.wrong_way_min_cosine,
+                                        },
+                                    )
+                                )
 
                         prev.last_center = (cx, cy)
                         prev.last_timestamp = timestamp_sec
@@ -230,14 +318,18 @@ def analyze_frames(
                         "bbox_xyxy": [round(v, 1) for v in [x1, y1, x2, y2]],
                         "speed_kmh": round(state.smoothed_speed_kmh, 1),
                         "stopped_alert": state.stopped_emitted,
+                        "wrong_way_alert": state.wrong_way_emitted,
                     }
                     active_detections.append(det_info)
 
-                    color = (0, 0, 255) if state.stopped_emitted else (0, 200, 0)
+                    is_alert = state.stopped_emitted or state.wrong_way_emitted
+                    color = (0, 0, 255) if is_alert else (0, 200, 0)
                     cv2.rectangle(frame, (int(x1), int(y1)), (int(x2), int(y2)), color, 2)
                     label = f"ID:{track_id} {cls_name} {state.smoothed_speed_kmh:.0f}km/h"
                     if state.stopped_emitted:
                         label += " [STOPPED]"
+                    if state.wrong_way_emitted:
+                        label += " [WRONG-WAY]"
                     cv2.putText(
                         frame,
                         label,
@@ -248,11 +340,17 @@ def analyze_frames(
                         2,
                     )
 
+            if zone_eval.restricted_polygon is not None:
+                poly_pts = zone_eval.restricted_polygon.reshape((-1, 2)).astype(int)
+                cv2.polylines(
+                    frame, [poly_pts], isClosed=True, color=(0, 165, 255), thickness=2
+                )
+
             line_y_int = int(count_line_y)
             cv2.line(frame, (0, line_y_int), (resize_w, line_y_int), (255, 200, 0), 2)
             cv2.putText(
                 frame,
-                f"Count: {total_count} | Anomalies: {len(anomalies)}",
+                f"[{active_backend}] Count: {total_count} | Anomalies: {len(anomalies)}",
                 (12, 24),
                 cv2.FONT_HERSHEY_SIMPLEX,
                 0.65,
@@ -270,9 +368,14 @@ def analyze_frames(
             )
     finally:
         writer.release()
+        _transcode_to_h264(out_video_file, target_fps)
 
     report: dict[str, Any] = {
         "summary": {
+            "backend": active_backend,
+            "model_artifact": active_artifact,
+            "homography_enabled": calibrator.enabled,
+            "zones_enabled": zone_eval.enabled,
             "frames_processed": len(frame_records),
             "total_line_crossings": total_count,
             "counts_by_class": dict(counts_by_class),

@@ -41,3 +41,22 @@ def test_health_and_predict_image() -> None:
         assert body["image_height"] == 360
         assert isinstance(body["total_vehicles"], int)
         assert isinstance(body["detections"], list)
+def test_analyze_video_upload(tmp_path) -> None:
+    sample_mp4 = tmp_path / "tiny_traffic.mp4"
+    fourcc = cv2.VideoWriter_fourcc(*"mp4v")
+    writer = cv2.VideoWriter(str(sample_mp4), fourcc, 10.0, (640, 640))
+    for _ in range(12):
+        writer.write(np.zeros((640, 640, 3), dtype=np.uint8))
+    writer.release()
+
+    with TestClient(app) as client:
+        with sample_mp4.open("rb") as f:
+            res = client.post(
+                "/analyze/video",
+                files={"file": ("tiny_traffic.mp4", f, "video/mp4")},
+            )
+        assert res.status_code == 200
+        body = res.json()
+        assert body["filename"] == "tiny_traffic.mp4"
+        assert "summary" in body
+        assert body["summary"]["frames_processed"] >= 1
